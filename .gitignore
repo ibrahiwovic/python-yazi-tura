@@ -1,0 +1,11 @@
+# Python önbelleği ve sanal ortamları
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Yerel editör ve işletim sistemi dosyaları
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
